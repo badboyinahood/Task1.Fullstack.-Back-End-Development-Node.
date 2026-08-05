@@ -1,0 +1,18 @@
+{
+  "name": "file-organizer",
+  "version": "1.0.0",
+  "description": "A small CLI utility for analysing and organising files",
+  "type": "module",
+  "bin": {
+    "file-organizer": "./file-organizer.js"
+  },
+  "scripts": {
+    "scan": "node file-organizer.js scan",
+    "duplicates": "node file-organizer.js duplicates",
+    "organize": "node file-organizer.js organize",
+    "cleanup": "node file-organizer.js cleanup"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}
